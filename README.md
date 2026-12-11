@@ -1,5 +1,9 @@
 # 2026-12-11-learn-rust-wth-mcp
 
+[AI](AI)
+
+[2026-12-11_18-52-24_conv_02870932_how_can_i_learn_rust.json](AI/2026-12-11_18-52-24_conv_02870932_how_can_i_learn_rust.json)
+
 > How can I learn rust?
 
 To help you start your journey with Rust, I can provide a structured roadmap and a personalized learning path based on your current experience.
