@@ -1,0 +1,12 @@
+Connecting to Rust Learning MCP Server at: http://server:3000/mcp
+Available Learning Tools: [Tool { name: "get_curriculum_roadmap", title: None, description: Some("Get the full curriculum roadmap for the Rust course."), input_schema: {"$schema": String("https://json-schema.org/draft/2020-12/schema"), "properties": Object {"_dummy": Object {"type": Array [String("string"), String("null")]}}, "type": String("object")}, output_schema: None, annotations: None, icons: None, meta: None }, Tool { name: "get_learning_path", title: None, description: Some("Generate a personalized learning path based on the user's current mastery level."), input_schema: {"$defs": Object {"RustTopic": Object {"enum": Array [String("ownership"), String("borrowing"), String("lifetimes"), String("traits"), String("concurrency"), String("async")], "type": String("string")}}, "$schema": String("https://json-schema.org/draft/2020-12/schema"), "properties": Object {"topic": Object {"$ref": String("#/$defs/RustTopic")}}, "required": Array [String("topic")], "type": String("object")}, output_schema: None, annotations: None, icons: None, meta: None }, Tool { name: "get_lesson_details", title: None, description: Some("Get a detailed overview of a specific Rust concept."), input_schema: {"$defs": Object {"RustTopic": Object {"enum": Array [String("ownership"), String("borrowing"), String("lifetimes"), String("traits"), String("concurrency"), String("async")], "type": String("string")}}, "$schema": String("https://json-schema.org/draft/2020-12/schema"), "properties": Object {"topic": Object {"$ref": String("#/$defs/RustTopic")}}, "required": Array [String("topic")], "type": String("object")}, output_schema: None, annotations: None, icons: None, meta: None }]
+Requesting learning path for 'Borrowing'...
+Result: {
+  "content": [
+    {
+      "type": "text",
+      "text": "failed to deserialize parameters: unknown variant `Borrowing`, expected one of `ownership`, `borrowing`, `lifetimes`, `traits`, `concurrency`, `async`"
+    }
+  ],
+  "isError": true
+}
